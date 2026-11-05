@@ -10,7 +10,32 @@
   "tag": "dataset-{commit12}",
   "asset": "dataset.tar.gz"
  },
- "claims": [],
+ "claims": [
+  "LMLExplore.Bandits.ucb_regret_le_sqrt",
+  "LMLExplore.Bandits.ucbF_regret_le",
+  "LMLExplore.Bandits.moss_regret_le",
+  "LMLExplore.Bandits.klucb_regret_le",
+  "LMLExplore.Bandits.tendsto_gaussianTS_regret_div_log_gaussianBandit",
+  "LMLExplore.Bandits.exists_le_integral_regret_of_klDiv_le",
+  "LMLExplore.Bandits.eventually_mul_log_le_integral_regret_of_isConsistent",
+  "LMLExplore.le_measureReal_forall_sqrt_inner_ridgeEstimate_sub_lt",
+  "LMLExplore.Bandits.OFUL.le_measureReal_linearRegret_le",
+  "LMLExplore.Bandits.Exp3.advRegret_le_sqrt",
+  "LMLExplore.OnlineLearning.ftrl_regret_le_of_antitone",
+  "LMLExplore.OnlineLearning.mirrorDescent_regret_le",
+  "LMLExplore.Identification.IdentTask.IsDeltaCorrect.charTime_mul_le_expectedStoppingTime",
+  "LMLExplore.Identification.IdentTask.eventually_expectedStoppingTime_trackAndStop_le",
+  "LMLExplore.Identification.measureReal_histOutputMeasure_lucbOfRate_le_of_hasSubgaussianMGF",
+  "LMLExplore.Identification.isDeltaCorrect_successiveEliminationOfRate",
+  "LMLExplore.Identification.isDeltaPAC_medianElimination",
+  "LMLExplore.Identification.SuccessiveRejects.measureReal_output_ne_le",
+  "LMLExplore.Identification.SequentialHalving.measureReal_output_ne_le",
+  "Learning.MDP.bellman_optValue",
+  "Learning.MDP.isGreatest_runValue",
+  "Learning.MDP.IsPolicyIteration.exists_le_card_value_eq_optValue",
+  "Learning.MDP.runValue_sub_integral_value",
+  "Learning.MDP.Episodic.EpisodicMDP.integral_optValue_sub_integral_value_le_two_mul_sum"
+ ],
  "maintainers": [],
  "imports": [
   {
