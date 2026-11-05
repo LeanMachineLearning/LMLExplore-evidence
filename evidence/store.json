@@ -1,0 +1,23 @@
+{
+ "spec": "ltb-evidence-store/1",
+ "name": "LMLExplore",
+ "library": {
+  "repo": "LeanMachineLearning/LMLExplore",
+  "root": "LMLExplore"
+ },
+ "datasets": {
+  "repo": "LeanMachineLearning/LMLExplore",
+  "tag": "dataset-{commit12}",
+  "asset": "dataset.tar.gz"
+ },
+ "claims": [],
+ "maintainers": [],
+ "imports": [
+  {
+   "repo": "LeanMachineLearning/LML-evidence"
+  },
+  {
+   "repo": "LeanTrustBuilders/mathlib-probability-evidence"
+  }
+ ]
+}
