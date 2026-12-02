@@ -29,8 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: LeanTrustBuilders/evidence-store/intake@v0.9.0
+      - uses: LeanTrustBuilders/evidence-store/intake@v0.10.0
         with:
           store: evidence
           pages-workflow: ''
-          ref: v0.9.0
+          ref: v0.10.0
