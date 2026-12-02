@@ -44,5 +44,17 @@
   {
    "repo": "LeanTrustBuilders/mathlib-probability-evidence"
   }
- ]
+ ],
+ "bridges": [
+  {
+   "repo": "LeanTrustBuilders/mathlib-bridges",
+   "datasets": {
+    "tag": "dataset-{commit12}"
+   }
+  }
+ ],
+ "carrier": {
+  "kind": "github",
+  "id": "ltb-bridges[bot]"
+ }
 }
