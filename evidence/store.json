@@ -47,6 +47,12 @@
  ],
  "bridges": [
   {
+   "repo": "LeanMachineLearning/bridges",
+   "datasets": {
+    "tag": "dataset-{commit12}"
+   }
+  },
+  {
    "repo": "LeanTrustBuilders/mathlib-bridges",
    "datasets": {
     "tag": "dataset-{commit12}"
