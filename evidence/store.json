@@ -40,9 +40,6 @@
  "imports": [
   {
    "repo": "LeanMachineLearning/LML-evidence"
-  },
-  {
-   "repo": "LeanTrustBuilders/mathlib-probability-evidence"
   }
  ],
  "bridges": [
