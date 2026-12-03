@@ -18,7 +18,6 @@
   "Learning.Environment.IsKeyDetermined.klBer_measureReal_stoppedHistMeasure_le",
   "LMLExplore.Bandits.eventually_mul_log_le_integral_pullCount_of_bipolarRate",
   "LMLExplore.Bandits.exists_integral_pullCount_le_mul_log_and_integral_sub_pullCount_le",
-  "LMLExplore.Bandits.ucb_regret_le_sqrt",
   "LMLExplore.Bandits.ucbF_regret_le",
   "LMLExplore.Bandits.moss_regret_le",
   "LMLExplore.Bandits.klucb_regret_le",
