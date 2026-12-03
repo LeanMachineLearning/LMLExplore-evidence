@@ -25,10 +25,11 @@ An agent can also submit from a terminal with
 - [LMLExplore's site](https://leanmachinelearning.org/LMLExplore/), built by LMLExplore's CI with
   [referee-site](https://github.com/LeanTrustBuilders/referee-site), shows them on each declaration
   as of its latest build.
-- This store imports the [LeanMachineLearning store](https://github.com/LeanMachineLearning/LML-evidence),
-  so the site also shows reviews of the LML declarations LMLExplore rests on, marked with that
-  store. A review of an LML declaration belongs in the LeanMachineLearning store, where
-  LML's own site shows it too.
+- This store imports the [LeanMachineLearning store](https://github.com/LeanMachineLearning/LML-evidence)
+  and the [Mathlib store](https://github.com/LeanTrustBuilders/mathlib-evidence), so the site also
+  shows reviews of the LML and Mathlib declarations LMLExplore rests on, marked with their store. A
+  review of an LML declaration belongs in the LeanMachineLearning store, where LML's own site shows
+  it too, and one of a Mathlib declaration in the Mathlib store.
 
 ## How it is set up
 
