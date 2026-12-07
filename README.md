@@ -27,8 +27,8 @@ An agent can also submit from a terminal with
   as of its latest build.
 - This store imports the [LeanMachineLearning store](https://github.com/LeanMachineLearning/LML-evidence)
   and the [Mathlib store](https://github.com/LeanTrustBuilders/mathlib-evidence), so the site also
-  shows reviews of the LML and Mathlib declarations LMLExplore rests on, marked with their store. A
-  review of an LML declaration belongs in the LeanMachineLearning store, where LML's own site shows
+  shows reviews of the LMLCore and Mathlib declarations LMLExplore rests on, marked with their store. A
+  review of an LMLCore declaration belongs in the LeanMachineLearning store, where LMLCore's own site shows
   it too, and one of a Mathlib declaration in the Mathlib store.
 
 ## How it is set up
